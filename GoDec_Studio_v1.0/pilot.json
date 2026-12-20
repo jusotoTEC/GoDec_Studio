@@ -1,0 +1,65 @@
+{
+  "rank": 5,
+  "gamma": 0.05,
+  "tol": 1e-08,
+  "iterations": 15,
+  "repetitions": 3,
+  "frames": 60,
+  "size": 64,
+  "seed": 42,
+  "oversampling": 10,
+  "q_rsvd": 2,
+  "q_brp": 3,
+  "eps": 1e-08,
+  "rank_values": [
+    2,
+    5,
+    10
+  ],
+  "gamma_values": [
+    0.025,
+    0.05,
+    0.1
+  ],
+  "frame_values": [
+    30,
+    60,
+    120
+  ],
+  "size_values": [
+    64,
+    128
+  ],
+  "lowrank_updates": 3,
+  "variants": [
+    "SVD-H",
+    "SVD-S",
+    "rSVD-H",
+    "rSVD-S",
+    "BRP-H",
+    "BRP-S",
+    "LS-H",
+    "LS-S",
+    "FP-H",
+    "FP-S",
+    "QR-H",
+    "QR-S"
+  ],
+  "fixed": false,
+  "joint_grid": true,
+  "threads": 2,
+  "font_size": 9,
+  "line_width": 1.2,
+  "figure_width": 7.16,
+  "dpi": 300,
+  "quality_frames": [
+    1,
+    30,
+    60
+  ],
+  "save_videos": true,
+  "motion_threshold": 0.035,
+  "motion_area": 3,
+  "motion_kernel": 3,
+  "motion_padding": 1
+}

@@ -1,0 +1,13 @@
+GoDec Benchmark Studio v1.0 | Windows
+
+1. Extract the complete ZIP archive into a new folder.
+2. In Spyder, open RUN_IN_SPYDER.py and press F5.
+3. If prompted in the Spyder console, type Y and press Enter.
+4. Wait for the application to open.
+
+The first installation requires internet access and 64-bit Python 3.11,
+3.12 or 3.13 with Tcl/Tk. If you only have Spyder, install Python 3.13
+with the Python launcher from https://www.python.org/downloads/windows/
+
+To start without Spyder, double-click run_app.bat.
+To check or repair dependencies, run install.bat.
