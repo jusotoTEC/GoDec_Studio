@@ -6,7 +6,7 @@
 
 ## Description
 
-GoDec Benchmark Studio is a Python desktop application for comparing twelve variants of Go Decomposition (GoDec) for video background subtraction. It combines six low-rank approximation methods with two sparse updates. Users can compare execution time, memory use, and reconstruction error, then inspect how each method separates the same video frames.
+**GoDec Benchmark Studio** is a Python desktop application for comparing twelve variants of Go Decomposition (GoDec) for video background subtraction. It combines six low-rank approximation methods with two sparse updates. Users can compare execution time, memory use, and reconstruction error, then inspect how each method separates the same video frames.
 
 Each column of the data matrix $A$ contains one vectorized grayscale frame. GoDec models the video as
 
