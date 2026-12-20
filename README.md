@@ -1,4 +1,5 @@
-# GoDec Benchmark Studio
+<p align="center"><img  src="https://github.com/jusotoTEC/GoDec_Studio/blob/main/paper/logo.png" e="width: 75%; height: 75%;"></p>
+
 
 **Version 1.0** · Python · Instituto Tecnológico de Costa Rica
 
