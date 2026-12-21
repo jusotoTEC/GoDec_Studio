@@ -1,4 +1,4 @@
-<p align="center"><img  src="https://github.com/jusotoTEC/GoDec_Studio/blob/main/paper/logo.png" e="width: 75%; height: 75%;"></p>
+<p align="center"><img  src="https://github.com/jusotoTEC/GoDec_Studio/blob/main/images/logo.png" e="width: 75%; height: 75%;"></p>
 
 
 **Version 1.0** · Python · Instituto Tecnológico de Costa Rica
@@ -17,7 +17,7 @@ $$
 
 where $L$ represents the low-rank background, $S$ captures sparse changes associated with the foreground, and $N$ is the residual.
 
-![GoDec Benchmark Studio desktop interface showing the experiment controls and results](paper/app_interface.png)
+![GoDec Benchmark Studio desktop interface showing the experiment controls and results](images/app_interface.png)
 
 ### Key features
 
