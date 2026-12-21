@@ -1,6 +1,6 @@
 GoDec Benchmark Studio v1.0 | Windows
 
-1. Extract the complete ZIP archive into a new folder.
+1. Extract the GoDec_Studio_v1.0 folder.
 2. In Spyder, open RUN_IN_SPYDER.py and press F5.
 3. If prompted in the Spyder console, type Y and press Enter.
 4. Wait for the application to open.
